@@ -113,7 +113,7 @@ gjorde.
 ## Vad programmet gör
 
 Två meningar.
-
+Du väljer ett namn sedan väljer du vilken fiende du vill möta, svag eller stark. Sedan så slåss man tills en vinner och efter det så kan man välja ifall man vill köra igen.
 ## Mönster jag använde
 
 Ett mönster från Mönsterkortet per rad, och raden eller variabeln där det sitter.
@@ -121,19 +121,20 @@ Ett mönster från Mönsterkortet per rad, och raden eller variabeln där det si
 ## Mina egna idéer
 
 Vilka kort hittade du på själv, och varför just de?
+.lower() för att göra det lättare för användaren. time.sleep så man hinner med och ser bättre ut. nedräkning med for, för att jag tyckte att det var bra.
 
 ## AI jag använde
 
 Prompten, vad du fick och vad du ändrade. Använde du ingen AI, skriv det.
-
+Jag använde inte
 ## Det som var svårast
 
 Vilket kort tog längst tid, och hur löste du det?
-
+Kampen tog längst tid, Jag löste det genom att testa mig fram.
 ## Om jag hade mer tid
 
 Minst en sak du skulle vilja förbättra.
-
+Jag skulle velat göra den mer avanserad genom att kunna få tillbaka hp mitt i fighten till exempel.
 ## Varför `while` och inte `for` i kampen?
 
 Vad är det i _problemet_, inte i koden, som avgör valet?
